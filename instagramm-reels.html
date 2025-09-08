@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Reels • Instagram</title>
+
+  <!-- OG-теги для красивого превью в WhatsApp -->
+  <meta property="og:title" content="Reels • Instagram">
+  <meta property="og:description" content="Посмотри этот жёсткий рилс!">
+  <meta property="og:image" content="https://yourdomain.com/preview.jpg">
+  <meta property="og:url" content="https://yourdomain.com">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="offline-container">
+    <h1>Нет подключения к интернету</h1>
+
+    <img id="dino" src="dino.png" alt="Chrome Dino">
+
+    <p class="hint">Попробуйте сделать следующее:</p>
+    <ul class="suggestions">
+      <li>Проверьте сетевые кабели, модем и маршрутизатор.</li>
+      <li>Подключитесь к сети Wi-Fi ещё раз.</li>
+      <li>Выполните диагностику сети.</li>
+    </ul>
+
+    <p class="error-code">ERR_INTERNET_DISCONNECTED</p>
+
+    <div id="loader" class="loader" aria-hidden="true"></div>
+    <button id="reload">Перезагрузить</button>
+  </div>
+
+  <audio id="trollAudio" loop preload="auto" playsinline>
+    <source src="zvuki-orgazm.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
